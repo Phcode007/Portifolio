@@ -9,14 +9,14 @@ const firaCode = Fira_Code({
 })
 
 export const metadata: Metadata = {
-  title: "Paulo Henrique Belarmino | Desenvolvedor Full Stack",
+  title: "Paulo Henrique Belarmino | Desenvolvedor Full Stack Júnior",
   description:
-    "Portfólio de Paulo Henrique Belarmino Santos - Desenvolvedor Full Stack com foco em Front-end.",
+    "Portfólio de Paulo Henrique Belarmino Santos - Desenvolvedor Full Stack Júnior com foco em Backend: NestJS, TypeScript e PostgreSQL. APIs REST, JWT, testes com Jest e front-end com React.",
   authors: [{ name: "Paulo Henrique Belarmino Santos" }],
-  keywords: ["Desenvolvedor Full Stack", "Front-end", "React", "Next.js", "Node.js", "Portfólio"],
+  keywords: ["Desenvolvedor Full Stack Júnior", "NestJS", "TypeScript", "PostgreSQL", "APIs REST", "React", "Node.js", "Portfólio"],
   openGraph: {
-    title: "Paulo Henrique Belarmino | Desenvolvedor Full Stack",
-    description: "Desenvolvedor Full Stack com foco em Front-end.",
+    title: "Paulo Henrique Belarmino | Desenvolvedor Full Stack Júnior",
+    description: "Desenvolvedor Full Stack Júnior com foco em Backend: NestJS, TypeScript e PostgreSQL.",
     type: "website",
     locale: "pt_BR",
   },

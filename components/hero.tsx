@@ -21,12 +21,12 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-md text-lg text-muted text-pretty typing-effect">
-            Desenvolvedor Full Stack com foco em Front-end
+            Desenvolvedor Full Stack Júnior com foco em Backend — NestJS, TypeScript e PostgreSQL
           </p>
 
           <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2 text-sm font-semibold text-foreground">
             <span className="size-2.5 rounded-full bg-primary shadow-[0_0_12px_rgba(65,166,126,0.7)]" />
-            Disponível para Freelance
+            Disponível para vagas júnior CLT — remoto
           </div>
 
           <div className="mt-8 flex flex-wrap gap-4">

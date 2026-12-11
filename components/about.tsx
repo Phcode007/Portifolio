@@ -2,7 +2,7 @@ import { Reveal } from "@/components/reveal"
 import { SectionTitle } from "@/components/section-title"
 import { stats } from "@/lib/data"
 
-const specialties = ["Design de Interface", "Arquitetura Front-end", "Performance & SEO"]
+const specialties = ["APIs REST", "Arquitetura Backend", "Front-end com React"]
 
 export function About() {
   return (
@@ -15,12 +15,14 @@ export function About() {
             <div className="space-y-4 text-muted leading-relaxed">
               <p>
                 Olá! Meu nome é <strong className="text-foreground">Paulo Henrique Belarmino Santos</strong>,
-                desenvolvedor Full Stack com foco em entregar produtos digitais de qualidade, performance e
-                experiência refinada.
+                desenvolvedor Full Stack Júnior com foco em Backend: construo APIs REST com NestJS, TypeScript e
+                PostgreSQL, com autenticação JWT, testes com Jest e documentação Swagger — e também atuo no
+                front-end com React, consumindo essas APIs.
               </p>
               <p>
-                Atuo com Front-end moderno, Node.js e arquiteturas escaláveis. Minha abordagem prioriza código
-                limpo, acessibilidade e interfaces com alta conversão.
+                Minha abordagem prioriza código limpo, arquitetura modular, testes e documentação clara — do suporte
+                a ERP na Avant/Linx e da operação de SAP na Ambev trago a prática de investigar incidentes, entender
+                dados e resolver problemas em produção.
               </p>
               <p>Além do código, sou entusiasta de leitura, finanças e aprendizado contínuo.</p>
             </div>

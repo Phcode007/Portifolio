@@ -124,24 +124,23 @@ export type ExperienceItem = {
 
 export const experiences: ExperienceItem[] = [
   {
-    date: "2026 — Presente",
-    role: "Freelance Developer",
+    date: "11/2024 — 06/2025",
+    role: "Assistente Técnico de TI",
     company:
-      "Desenvolvimento de soluções personalizadas para clientes diversos, com foco em interfaces de alta performance, experiência do usuário e otimização SEO.",
+      "Avant Soluções (Franquia Linx) — Suporte técnico N1/N2 ao ERP Linx, triagem e investigação de incidentes, levantamento de requisitos, documentação técnica, manuais e base de conhecimento, treinamento de usuários e acompanhamento de chamados.",
   },
   {
-    date: "2025 — 2026",
-    role: "Full Stack Bootcamp Generation Brasil",
+    date: "05/2022 — 08/2023",
+    role: "Assistente Administrativo (Jovem Aprendiz)",
     company:
-      "Atuação em times ágeis construindo features, atuando com revisão de código, integração e deploys, além de automatização de testes.",
+      "Ambev — Operação de SAP, controle de documentos e relatórios, monitoramento de KPIs e suporte à logística de entregas e estoque.",
   },
 ]
 
 export const stats = [
-  { number: "1", label: "Ano de Experiência" },
+  { number: "2", label: "Anos de Experiência" },
   { number: "4", label: "Projetos Concluídos" },
-  { number: "12+", label: "Tecnologias" },
-  { number: "100%", label: "Compromisso" },
+  { number: "11", label: "Tecnologias" },
 ]
 
 export const socialLinks = [
