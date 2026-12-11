@@ -71,6 +71,28 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Instant Desk",
+    logo: "/projects/instant-desk.svg",
+    description:
+      "Sistema de Help Desk SaaS com API REST em NestJS: abertura, categorização e priorização de tickets, comentários e anexos, autenticação JWT com perfis (USER, SUPPORT, ADMIN) e isolamento de dados por empresa (multi-tenancy). Documentação Swagger e testes e2e com Jest, em produção no Render.",
+    status: "Completo",
+    tags: ["NestJS", "TypeScript", "PostgreSQL", "JWT"],
+    demoLabel: "Demo",
+    demoUrl: "https://instant-desk.onrender.com",
+    codeUrl: "https://github.com/Phcode007/instant_desk",
+  },
+  {
+    title: "Blog Pessoal API",
+    logo: "/projects/blog-pessoal.svg",
+    description:
+      "API REST para blog pessoal em NestJS: cadastro e login de usuários com JWT, CRUD de postagens e temas, documentação Swagger e testes com Jest.",
+    status: "Completo",
+    tags: ["NestJS", "TypeScript", "PostgreSQL", "JWT"],
+    demoLabel: "Demo",
+    demoUrl: "",
+    codeUrl: "https://github.com/Phcode007/blogpessoal",
+  },
+  {
     title: "Wiki Books",
     logo: "/projects/wikibooks.png",
     description:
@@ -91,17 +113,6 @@ export const projects: Project[] = [
     demoLabel: "Demo",
     demoUrl: "https://garoinha.vercel.app/",
     codeUrl: "https://github.com/Phcode007/garoinha",
-  },
-  {
-    title: "FitLink",
-    logo: "/projects/fitlink.png",
-    description:
-      "Aplicação de gestão fitness com tracking de treinos, evolução de cargas e dashboard analítico. Sistema completo de autenticação.",
-    status: "Em Construção",
-    tags: ["React", "Node.js", "PostgreSQL"],
-    demoLabel: "Preview",
-    demoUrl: "https://fit-link-eta.vercel.app/",
-    codeUrl: "https://github.com/Phcode007/fitlink",
   },
 ]
 
@@ -128,7 +139,7 @@ export const experiences: ExperienceItem[] = [
 
 export const stats = [
   { number: "1", label: "Ano de Experiência" },
-  { number: "3", label: "Projetos Concluídos" },
+  { number: "4", label: "Projetos Concluídos" },
   { number: "12+", label: "Tecnologias" },
   { number: "100%", label: "Compromisso" },
 ]
