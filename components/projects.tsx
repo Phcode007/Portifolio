@@ -54,15 +54,17 @@ export function Projects() {
                 </div>
 
                 <div className="mt-6 flex gap-3">
-                  <a
-                    href={project.demoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-background transition-colors hover:bg-primary-dark"
-                  >
-                    {project.demoLabel}
-                    <HiArrowUpRight size={14} />
-                  </a>
+                  {project.demoUrl && (
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-background transition-colors hover:bg-primary-dark"
+                    >
+                      {project.demoLabel}
+                      <HiArrowUpRight size={14} />
+                    </a>
+                  )}
                   <a
                     href={project.codeUrl}
                     target="_blank"
