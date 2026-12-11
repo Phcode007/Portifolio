@@ -2,7 +2,7 @@
 
 Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e experiências como Desenvolvedor Full Stack.
 
-🔗 **Site no ar:** https://portfolio-pag.vercel.app
+🔗 **Site no ar:** https://portifolio-pag.vercel.app
 
 ## Sobre o projeto
 
@@ -73,4 +73,4 @@ npm start
 
 - LinkedIn: [paulo-henrique-belarmino-ads](https://www.linkedin.com/in/paulo-henrique-belarmino-ads)
 - GitHub: [@Phcode007](https://github.com/Phcode007)
-- Portfólio: [portfolio-pag.vercel.app](https://portfolio-pag.vercel.app)
+- Portfólio: [portifolio-pag.vercel.app](https://portifolio-pag.vercel.app)
