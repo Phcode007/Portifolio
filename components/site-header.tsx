@@ -7,6 +7,8 @@ const navItems = [
   { label: "Sobre", href: "#about" },
   { label: "Skills", href: "#stacks" },
   { label: "Projetos", href: "#projects" },
+  { label: "Formação", href: "#education" },
+  { label: "Contato", href: "#contact" },
 ]
 
 export function SiteHeader() {

@@ -137,6 +137,36 @@ export const experiences: ExperienceItem[] = [
   },
 ]
 
+export type EducationItem = {
+  date: string
+  title: string
+  institution: string
+  description: string
+}
+
+export const education: EducationItem[] = [
+  {
+    date: "08/2025",
+    title: "Análise e Desenvolvimento de Sistemas",
+    institution: "Unicesumar — Graduação",
+    description:
+      "Graduação em desenvolvimento de software: programação, banco de dados, engenharia de software e projetos.",
+  },
+  {
+    date: "2025",
+    title: "Bootcamp Full Stack — 400h",
+    institution: "Generation Brasil",
+    description:
+      "Formação intensiva full stack com NestJS, TypeScript, PostgreSQL, JWT e Jest, aplicando arquitetura modular e princípios SOLID.",
+  },
+  {
+    date: "07/2023",
+    title: "Técnico em Eletrotécnica",
+    institution: "IFS — Instituto Federal de Sergipe",
+    description: "Formação técnica em eletrotécnica pelo Instituto Federal de Sergipe.",
+  },
+]
+
 export const stats = [
   { number: "2", label: "Anos de Experiência" },
   { number: "4", label: "Projetos Concluídos" },
