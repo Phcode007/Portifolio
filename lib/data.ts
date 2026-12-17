@@ -146,7 +146,7 @@ export type EducationItem = {
 
 export const education: EducationItem[] = [
   {
-    date: "08/2025",
+    date: "10/2024",
     title: "Análise e Desenvolvimento de Sistemas",
     institution: "Unicesumar — Graduação",
     description:

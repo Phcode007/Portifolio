@@ -16,7 +16,7 @@ export function Contact() {
 
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
-              href="/curriculo-paulo-henrique.pdf"
+              href="https://drive.google.com/file/d/1TLtnv8e1d30umvQnHcIDMH7u9HLpZ6zL/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 font-semibold text-background shadow-lg shadow-primary/20 transition-all hover:-translate-y-0.5 hover:bg-primary-dark"
