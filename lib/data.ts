@@ -11,6 +11,9 @@ import {
   SiPostgresql,
   SiGit,
   SiJest,
+  SiPostman,
+  SiIntellijidea,
+  SiVisualstudiocode,
 } from "react-icons/si"
 
 export type Skill = {
@@ -54,6 +57,9 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       { name: "Git", Icon: SiGit, color: "#F05032" },
       { name: "Jest", Icon: SiJest, color: "#C21325" },
+      { name: "Postman", Icon: SiPostman, color: "#FF6C37" },
+      { name: "IntelliJ IDEA", Icon: SiIntellijidea, color: "#FE2857" },
+      { name: "VS Code", Icon: SiVisualstudiocode, color: "#007ACC" },
     ],
   },
 ]
@@ -170,7 +176,7 @@ export const education: EducationItem[] = [
 export const stats = [
   { number: "2", label: "Anos de Experiência" },
   { number: "4", label: "Projetos Concluídos" },
-  { number: "11", label: "Tecnologias" },
+  { number: "14", label: "Tecnologias" },
 ]
 
 export const socialLinks = [
