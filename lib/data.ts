@@ -13,8 +13,8 @@ import {
   SiJest,
   SiPostman,
   SiIntellijidea,
-  SiVisualstudiocode,
 } from "react-icons/si"
+import { VscVscode } from "react-icons/vsc"
 
 export type Skill = {
   name: string
@@ -59,7 +59,7 @@ export const skillCategories: SkillCategory[] = [
       { name: "Jest", Icon: SiJest, color: "#C21325" },
       { name: "Postman", Icon: SiPostman, color: "#FF6C37" },
       { name: "IntelliJ IDEA", Icon: SiIntellijidea, color: "#FE2857" },
-      { name: "VS Code", Icon: SiVisualstudiocode, color: "#007ACC" },
+      { name: "VS Code", Icon: VscVscode, color: "#007ACC" },
     ],
   },
 ]
